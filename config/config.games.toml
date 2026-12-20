@@ -1,2 +1,3 @@
 [bootstrap.packages]
 "dnf:steam" = "latest"
+"dnf:dolphin-emu" = "latest"
