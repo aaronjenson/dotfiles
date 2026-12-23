@@ -1,3 +1,4 @@
 [bootstrap.packages]
 "dnf:steam" = "latest"
 "dnf:dolphin-emu" = "latest"
+"flatpak:org.prismlauncher.PrismLauncher" = "latest"
